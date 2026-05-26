@@ -1,0 +1,2 @@
+user_id,total_cycles,avg_cycle_days,rage_quit_count,churn_signal_count,low_activity_count,pct_low_activity,pct_aggressive,pct_casual,pct_tilted,pct_stable_momentum,pct_decelerating_momentum,pct_erratic_momentum,avg_gap_days,max_gap_days,gaming_label
+54074,7,4.142857142857143,3,1,1,0.14285714285714285,0.42857142857142855,0.14285714285714285,0.42857142857142855,0.42857142857142855,0.42857142857142855,0.14285714285714285,1.1666666666666667,2,Winning-Oriented

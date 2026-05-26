@@ -1,0 +1,5 @@
+memory_chroma/
+.venv/
+.env
+__pycache__/
+*.pyc

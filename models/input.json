@@ -1,0 +1,229 @@
+{"users": [
+    {
+      "user_id": "54074",
+  "Engagement Cycles": [
+    {
+      "cycle": "Cycle 1",
+      "user_id": "54074",
+      "date_range": "2025-04-19 to 2025-04-21",
+      "number of days": 3,
+      "streak_trigger_event": "Loss streak",
+      "play_type": "Tilted",
+      "rage_quit_signal": true,
+      "momentum_factor": "Decelerating",
+      "labels": ["consecutive_losses", "low_activity", "high_risk"],
+      "withdrawal_behavior": "Exit after loss",
+      "deposit_pattern": "In-streak top-up",
+      "deposit_motivation": "Chasing losses",
+      "money_behavior_type": "High churn risk",
+      "summary": "User faced a loss streak with max consecutive losses reaching 10. After a series of losses, they topped up their balance but showed signs of tilting and redeemed after losing, indicating a potential rage quit."
+    },
+    {
+      "cycle": "Cycle 2",
+      "user_id": "54074",
+      "date_range": "2025-04-22 to 2025-04-23",
+      "number of days": 2,
+      "streak_trigger_event": "Balance recharge",
+      "play_type": "Aggressive",
+      "rage_quit_signal": false,
+      "momentum_factor": "Stable",
+      "labels": ["active_play", "consecutive_wins"],
+      "withdrawal_behavior": "Profit lock-in",
+      "deposit_pattern": "Pre-play top-up",
+      "deposit_motivation": "Session starter",
+      "money_behavior_type": "Momentum banker",
+      "summary": "Following a balance recharge, the user played aggressively, achieving a win streak with max consecutive wins of 6, and locked in profits without showing signs of quitting."
+    },
+    {
+      "cycle": "Cycle 3",
+      "user_id": "54074",
+      "date_range": "2025-04-24 to 2025-04-26",
+      "number of days": 3,
+      "streak_trigger_event": "None",
+      "play_type": "Casual",
+      "rage_quit_signal": false,
+      "momentum_factor": "Decelerating",
+      "labels": ["casual", "high_risk"],
+      "withdrawal_behavior": "Continuous redemption",
+      "deposit_pattern": "No deposit",
+      "deposit_motivation": "Inorganic",
+      "money_behavior_type": "Cautious redeemer",
+      "summary": "User displayed a casual play style with a focus on continuous redemption of winnings, but without any additional deposits. Their engagement decreased, pointing towards a more cautious approach."
+    },
+    {
+      "cycle": "Cycle 4",
+      "user_id": "54074",
+      "date_range": "2025-04-27 to 2025-04-28",
+      "number of days": 2,
+      "streak_trigger_event": "Balance recharge",
+      "play_type": "Aggressive",
+      "rage_quit_signal": false,
+      "momentum_factor": "Stable",
+      "labels": ["active_play", "consecutive_wins"],
+      "withdrawal_behavior": "No redeem",
+      "deposit_pattern": "In-streak top-up",
+      "deposit_motivation": "Capitalizing on momentum",
+      "money_behavior_type": "Momentum banker",
+      "summary": "After a balance top-up, the user engaged in aggressive gameplay and achieved a noticeable win streak without redeeming, indicating they were capitalizing on their momentum."
+    },
+    {
+      "cycle": "Cycle 5",
+      "user_id": "54074",
+      "date_range": "2025-04-29 to 2025-05-02",
+      "number of days": 4,
+      "streak_trigger_event": "Balance recharge",
+      "play_type": "Tilted",
+      "rage_quit_signal": true,
+      "momentum_factor": "Decelerating",
+      "labels": ["consecutive_losses", "high_risk"],
+      "withdrawal_behavior": "Exit after loss",
+      "deposit_pattern": "Post-loss top-up",
+      "deposit_motivation": "Chasing losses",
+      "money_behavior_type": "High churn risk",
+      "summary": "The user faced significant losses, leading to a rage quit signal. Following a balance recharge, they continued to play aggressively but incurred further losses, resulting in another exit after a loss."
+    },
+    {
+      "cycle": "Cycle 6",
+      "user_id": "54074",
+      "date_range": "2025-05-03 to 2025-05-05",
+      "number of days": 3,
+      "streak_trigger_event": "None",
+      "play_type": "Aggressive",
+      "rage_quit_signal": false,
+      "momentum_factor": "Stable",
+      "labels": ["active_play"],
+      "withdrawal_behavior": "Exit after win",
+      "deposit_pattern": "No deposit",
+      "deposit_motivation": "Inorganic",
+      "money_behavior_type": "Cautious redeemer",
+      "summary": "The user maintained an aggressive play style, achieving wins and redeeming without adding more funds. They demonstrated consistent engagement until the end of the cycle."
+    },
+    {
+      "cycle": "Cycle 7",
+      "user_id": "54074",
+      "date_range": "2025-05-07 to 2025-05-18",
+      "number of days": 12,
+      "streak_trigger_event": "None",
+      "play_type": "Tilted",
+      "rage_quit_signal": true,
+      "momentum_factor": "Erratic",
+      "labels": ["consecutive_losses", "high_risk", "churn_signal"],
+      "withdrawal_behavior": "Exit after loss",
+      "deposit_pattern": "In-streak top-up",
+      "deposit_motivation": "Chasing losses",
+      "money_behavior_type": "High churn risk",
+      "summary": "User displayed signs of frustration with a significant number of losses, leading to erratic gameplay. They topped up multiple times but ultimately redeemed after losses, indicating a high churn signal and potential exit."
+    }
+  ]
+      ,
+      "Gaming Perception": {
+        "label": "Winning-Oriented",
+        "reason": "Alternating win/loss streaks with increased game density after wins (avg_games_per_hour_after_win=2.0 post-win on 2025-05-17) and risk-seeking behavior during losing streaks (avg_games_per_hour_after_loss=2.33 on 2025-05-04)."
+      },
+      "Money Behaviour": {
+        "intent_persona": {
+          "label": "Top-up Player",
+          "reason": "Frequent small deposits implied by consistent gameplay duration (23-72 mins/session) despite negative net outcomes, with no recorded redemptions"
+        },
+        "wager_based": {
+          "label": "Mid-Stakes Consistent",
+          "reason": "Moderate bet sizes indicated by consistent session durations (23-72 mins) and stable game volumes (2-14 games/session) across all active periods"
+        },
+        "redeem_based": {
+          "label": "Saver",
+          "reason": "No redemption events recorded during 1-month period despite accumulating negative balances (-$45.83) and a single positive balance ($23.66)"
+        },
+        "wallet_balance_based": {
+          "label": "Cash-Light Player",
+          "reason": "No data on wallet balances, but consistent play despite negative net outcomes suggests minimal cash reserves and no hoarding behavior"
+        }
+      },
+      "Gameplay": {
+        "RealStakeReal": {
+          "Skill Level": "Novice",
+          "Play Type": "Defensive",
+          "Reason": "Very low win ratio (0.136), high max losing streak (40), and a low risk-to-reward ratio (-3.242) suggest inexperience and a conservative approach with frequent drops (deals_drop_rate: 0.66)."
+        },
+        "201 PoolReal": {
+          "Skill Level": "Competent",
+          "Play Type": "Opportunistic",
+          "Reason": "Moderate win ratio (0.387), a positive risk-to-reward ratio (27.556), and a reasonable max losing streak (11) indicate better strategy and situational awareness compared to lower-skill games."
+        },
+        "Shark NLH": {
+          "Skill Level": "Novice",
+          "Play Type": "Experimental",
+          "Reason": "Zero in avg_game_rank and deals_win_rate suggest inexperience. However, the high risk-to-reward ratio (8.182) and a higher-than-average games_per_day indicate trying new strategies and formats."
+        },
+        "101 PoolReal": {
+          "Skill Level": "Casual",
+          "Play Type": "Defensive",
+          "Reason": "Moderate win ratio (0.385) with a negative risk-to-reward ratio (-10.606) and a high deals_drop_rate (0.467) imply occasional play with a conservative style."
+        },
+        "Expert Fast NL": { 
+          "Skill Level": "Novice",
+          "Play Type": "Defensive",
+          "Reason": "Low win ratio (0.27) and negative risk-to-reward ratio (-6.734) with no drop rate and no game rank suggest inexperience and cautious play in a high-skill format."
+        },
+        "Masters NLH": {
+          "Skill Level": "Advanced",
+          "Play Type": "Experimental",
+          "Reason": "High win ratio (0.5) with high games_per_day (23) and a high win_rate_ratio_last_vs_first_half_games (1.875) suggests adaptability and consistent improvement, likely testing strategies."
+        },
+        "Amateur Fast": {
+          "Skill Level": "Novice",
+          "Play Type": "Opportunistic",
+          "Reason": "Moderate win ratio (0.452) with a high risk-to-reward ratio (911.542) and no drop rate suggests some strategic insight and risk-taking in low-stakes games."
+        },
+        "Novice NLH": {
+          "Skill Level": "Novice",
+          "Play Type": "Defensive",
+          "Reason": "Low win ratio (0.306) with negative risk-to-reward ratio (-2.945) and no drop rate suggest a cautious, inexperienced approach."
+        },
+        "Pro NLH 2": {
+          "Skill Level": "Casual",
+          "Play Type": "Defensive",
+          "Reason": "Moderate win ratio (0.312) and a negative risk-to-reward ratio (-1.304) with a high games_per_day suggest inconsistent strategy and conservative behavior."
+        },
+        "JUMBO": {
+          "Skill Level": "Advanced",
+          "Play Type": "Opportunistic",
+          "Reason": "High net wins average (327.615) and positive risk-to-reward ratio (0.802), along with high win_rate_ratio_last_vs_first_half_games (3.0), indicate a skillful, adaptive tournament player."
+        },
+        "SpinDeal1Real": {
+          "Skill Level": "Novice",
+          "Play Type": "Defensive",
+          "Reason": "Zero win ratio with a negative risk-to-reward ratio (-1.0) and high max losing streak (5) indicate inexperience with a conservative approach."
+        },
+        "POKER_JUMBO": {
+          "Skill Level": "Novice",
+          "Play Type": "Experimental",
+          "Reason": "Zero win ratio with minimal games (3) and a very high avg_game_duration_mins (249.417) suggests early learning and testing in tournaments."
+        },
+        "51 PoolReal": {
+          "Skill Level": "Novice",
+          "Play Type": "Defensive",
+          "Reason": "Zero win ratio with a negative risk-to-reward ratio and a high deals_drop_rate (0.778) suggest inexperience and a conservative approach."
+        },
+        "Overall": {
+          "Skill Level": "Casual",
+          "Play Type": "Opportunistic",
+          "Reason": "The user has a moderate level of skill in certain games (e.g., 201 PoolReal and JUMBO) but is in the novice range in most, indicating inconsistent performance. Their play type is opportunistic, adapting based on game type and hand strength, especially in slightly higher stakes."
+        },
+        "Attributes/Metrics Responsible": [
+          "Win ratio",
+          "Risk-to-reward ratio",
+          "Average bet amount",
+          "Games per day",
+          "Deals drop rate",
+          "Average game rank",
+          "Net wins average",
+          "Max winning streak",
+          "Max losing streak",
+          "Win rate ratio last vs first half games"
+        ]
+      }
+    }
+
+  ]
+}
+
